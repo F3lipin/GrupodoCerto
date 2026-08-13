@@ -1,0 +1,8 @@
+		:root{--bg:#f5f7fa;--card:#fff;--accent:#2b6ef6;--text:#222}
+		html,body{height:100%;margin:0;font-family:system-ui,Segoe UI,Roboto,Arial}
+		body{background:var(--bg);color:var(--text);display:flex;align-items:center;justify-content:center}
+		.card{background:var(--card);padding:24px;border-radius:10px;box-shadow:0 6px 20px rgba(20,30,50,.08);max-width:720px;width:92%}
+		h1{margin:0 0 8px;font-size:1.4rem;color:var(--accent)}
+		p{margin:0 0 12px;line-height:1.4}
+		.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+		.item{padding:12px;border-radius:8px;background:#f8fafc;border:1px solid rgba(20,30,50,.03);text-align:center}
